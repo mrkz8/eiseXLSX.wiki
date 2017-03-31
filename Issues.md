@@ -1,6 +1,10 @@
 Welcome to the eiseXLSX wiki!
 
 Celda Vacia:
+Cuando estas trabajando con datos en celdas que no tengan informacion se alteraba los indices del array 
+
+`$eise->getDataByRange("$columnaInicio$i:$columnaFin$i");`
+
 
 Line 170:
 
